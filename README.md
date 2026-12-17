@@ -2,7 +2,6 @@
 
 # Arsalan Karami
 
-
 **Web3 Protocol Tester → Technical Writer**
 
 5+ years of hands-on testnet experience across 60+ Web3 & AI protocols.
