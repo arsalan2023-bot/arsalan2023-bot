@@ -1,6 +1,6 @@
 <div align="center">
 
-# Arsalan Karai
+# Arsalan Kara
 
 **Web3 Protocol Tester → Technical Writer**
 
